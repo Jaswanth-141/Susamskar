@@ -1,0 +1,139 @@
+{
+  "users": [
+    {
+      "_id": "admin-default",
+      "email": "admin@susamskar.org",
+      "passwordHash": "$2a$10$tZre5D9qI4C/oXg707lG7uqQWbeu3nO9NCOeX1S.3b715pEa8Vn0y",
+      "name": "Administrator",
+      "role": "admin",
+      "createdAt": "2026-06-25T04:12:01.357Z"
+    }
+  ],
+  "volunteers": [],
+  "contacts": [],
+  "donations": [
+    {
+      "_id": "don-1",
+      "name": "Amit Sharma",
+      "email": "amit.sharma@example.com",
+      "amount": 1000,
+      "status": "completed",
+      "transactionId": "TXN839405829",
+      "createdAt": "2026-06-23T04:12:01.358Z"
+    },
+    {
+      "_id": "don-2",
+      "name": "Priya Patel",
+      "email": "priya@example.com",
+      "amount": 5000,
+      "status": "completed",
+      "transactionId": "TXN102948573",
+      "createdAt": "2026-06-20T04:12:01.358Z"
+    }
+  ],
+  "events": [
+    {
+      "_id": "ev-1",
+      "title": "Awakening Values",
+      "date": "2026-06-12",
+      "description": "A Special Class for KV Students. Instilling essential life skills through storytelling, reflection, and fun activities.",
+      "location": "Kendriya Vidyalaya, Salt Lake, Kolkata, India",
+      "image": "https://susamskar-foundation-mjks.vercel.app/images/event1.jpeg",
+      "status": "completed",
+      "createdAt": "2026-06-25T04:12:01.358Z"
+    },
+    {
+      "_id": "ev-2",
+      "title": "Rekindling Hearts",
+      "date": "2026-06-20",
+      "description": "A value-based experiential session to help students connect with themselves and grow with resilience, empathy, and clarity.",
+      "location": "Kendriya Vidyalaya, Kharagpur, India",
+      "image": "https://susamskar-foundation-mjks.vercel.app/images/event2.jpeg",
+      "status": "completed",
+      "createdAt": "2026-06-25T04:12:01.358Z"
+    },
+    {
+      "_id": "ev-3",
+      "title": "Inner Voice",
+      "date": "2026-07-06",
+      "description": "A personalized counselling session for students and parents to address emotional challenges and build mental resilience.",
+      "location": "DAV Model School, Medinipur, India",
+      "image": "https://susamskar-foundation-mjks.vercel.app/images/event3.jpeg",
+      "status": "upcoming",
+      "createdAt": "2026-06-25T04:12:01.358Z"
+    }
+  ],
+  "blogs": [
+    {
+      "_id": "blog-1",
+      "title": "Teaching Values in a Fast-Moving World",
+      "subtitle": "Why timeless values like empathy and patience are crucial for modern child development.",
+      "content": "In today's fast-paced digital era, children are bombarded with information from an early age. While technical education is essential, value education acts as an anchor, helping them navigate complex emotional landscapes. \n\nAt Susamskar Foundation, we believe that values like empathy, patience, and integrity shouldn't just be taught from books—they must be lived. Through interactive storytelling and community engagement, children learn to appreciate diverse perspectives and build deep, resilient emotional foundations.\n\n### Key Takeaways for Parents:\n1. **Model Empathy:** Children learn more from what they observe than what they are told.\n2. **Encourage Reflection:** Create small daily moments for children to reflect on their choices and feelings.\n3. **Praise Effort, Not Just Results:** Help children appreciate the process of learning and growing.",
+      "image": "https://susamskar-foundation-mjks.vercel.app/images/thanky.jpg",
+      "author": "Dr. Nijwm Wari",
+      "createdAt": "2026-06-22T04:12:01.358Z"
+    },
+    {
+      "_id": "blog-2",
+      "title": "What Children Really Learn from Us",
+      "subtitle": "How kids absorb emotional intelligence, self-control, and mindfulness from daily interactions.",
+      "content": "It is often said that children are like sponges—they absorb everything around them. But what exactly are they absorbing during their formative years? More than our words, they are absorbing our reactions, our conflicts, and our emotional regulation.\n\nOur 'Rekindling Hearts' initiative has shown that when educators and parents practice mindfulness and active listening, children naturally mirror these calm, focused states. Value-based education is not a separate curriculum; it is the quality of attention we bring to every interaction.",
+      "image": "https://susamskar-foundation-mjks.vercel.app/images/blog2.jpg",
+      "author": "Jayati Goswami",
+      "createdAt": "2026-06-15T04:12:01.358Z"
+    },
+    {
+      "_id": "blog-3",
+      "title": "Small Moments, Big Lessons",
+      "subtitle": "Short, real-life moments from Susamskar sessions highlighting the power of simple acts of kindness.",
+      "content": "During a recent workshop in Salt Lake, Kolkata, we observed a simple but profound moment. A student voluntarily shared their drawing supplies with a peer who had forgotten theirs, saying, 'Sharing makes our classroom happier.'\n\nThese micro-moments are the true indicators of success in value-based learning. When empathy becomes second nature, children are equipped with the social responsibility required to build a stronger, more compassionate society.",
+      "image": "https://susamskar-foundation-mjks.vercel.app/images/blog3.jpg",
+      "author": "Supriya Hazra",
+      "createdAt": "2026-06-10T04:12:01.358Z"
+    }
+  ],
+  "gallery": [
+    {
+      "_id": "g-1",
+      "title": "Children Cheering in Seminar",
+      "imageUrl": "https://susamskar-foundation-mjks.vercel.app/images/kids_smil.jpg",
+      "category": "YEP",
+      "createdAt": "2026-06-25T04:12:01.358Z"
+    },
+    {
+      "_id": "g-2",
+      "title": "Theatre Performance Wealthy Hearts",
+      "imageUrl": "https://susamskar-foundation-mjks.vercel.app/images/wealth.jpeg",
+      "category": "Arts",
+      "createdAt": "2026-06-25T04:12:01.358Z"
+    },
+    {
+      "_id": "g-3",
+      "title": "Teachers Planning Session",
+      "imageUrl": "https://susamskar-foundation-mjks.vercel.app/images/teaching.jpeg",
+      "category": "Teachers",
+      "createdAt": "2026-06-25T04:12:01.358Z"
+    },
+    {
+      "_id": "g-4",
+      "title": "Classroom Activity",
+      "imageUrl": "https://susamskar-foundation-mjks.vercel.app/images/rekindling.jpg",
+      "category": "Rekindling",
+      "createdAt": "2026-06-25T04:12:01.358Z"
+    },
+    {
+      "_id": "g-5",
+      "title": "Parenting Seminar",
+      "imageUrl": "https://susamskar-foundation-mjks.vercel.app/images/parenting.jpg",
+      "category": "Parenting",
+      "createdAt": "2026-06-25T04:12:01.358Z"
+    },
+    {
+      "_id": "g-6",
+      "title": "Counseling Session",
+      "imageUrl": "https://susamskar-foundation-mjks.vercel.app/images/counseling.jpeg",
+      "category": "Counseling",
+      "createdAt": "2026-06-25T04:12:01.358Z"
+    }
+  ]
+}

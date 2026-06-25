@@ -1,0 +1,6 @@
+{
+  "name": "Susamskar Foundation",
+  "description": "Vercel-native full-stack portal for Susamskar Foundation supporting student counseling, seminars, donation management, and educational blogs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
