@@ -1,7 +1,7 @@
 import express, { Request, Response, NextFunction } from 'express';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
-import { dbService } from './db';
+import { dbService } from './db.ts';
 import { v2 as cloudinary } from 'cloudinary';
 
 const router = express.Router();
